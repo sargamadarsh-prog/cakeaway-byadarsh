@@ -1,0 +1,9 @@
+{
+  "name": "cake-a-way",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "tsc --noEmit && vite build", "preview": "vite preview" },
+  "dependencies": { "@fontsource/playfair-display": "^5.1.0", "@fontsource/poppins": "^5.1.0" },
+  "devDependencies": { "typescript": "^5.6.3", "vite": "^6.0.0" }
+}
